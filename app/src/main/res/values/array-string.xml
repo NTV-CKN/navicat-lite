@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sqlite_encodings">
+        <item>UTF-8</item>
+        <item>UTF-16</item>
+        <item>UTF-16le</item>
+        <item>UTF-16be</item>
+    </string-array>
+
+    <string-array name="sqlite_data_types">
+        <item>INTEGER</item>
+        <item>VARCHAR</item>
+        <item>DATETIME</item>
+        <item>DOUBLE</item>
+    </string-array>
+</resources>
